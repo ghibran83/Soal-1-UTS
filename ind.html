@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio | Ghibran Athaya Syura Pratama</title>
+    <link rel="stylesheet" href="BS/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        padding-top: 70px;
+      }
+
+      section {
+        padding: 3rem 0;
+        scroll-margin-top: 90px;
+        background-color: transparent;
+      }
+
+      section:nth-of-type(even) {
+        background-color: #e9f4ff;
+      }
+      section:nth-of-type(odd) {
+        background-color: #d6eaff;
+      }
+
+      #hero {
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+      }
+      #hero .container {
+        position: relative;
+        z-index: 1;
+      }
+
+      #hero img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 50%;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        margin-bottom: 1rem;
+      }
+      #hero h2 {
+        margin-top: 1rem;
+        font-weight: bold;
+        font-size: 2rem;
+      }
+      #hero p {
+        font-size: 1.2rem;
+        color: #333;
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 576px) {
+        #hero img {
+          width: 120px;
+          height: 120px;
+        }
+        #hero h2 {
+          font-size: 1.3rem;
+        }
+        #hero p {
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#hero">My Portfolio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero Section Start -->
+    <section id="hero" class="hero">
+      <div class="container position-relative">
+        <img src="BS/img/ghibran pas photo.jpg" alt="Ghibran Athaya Syura Pratama" class="img-thumbnail" />
+        <h2>Ghibran Athaya Syura Pratama</h2>
+        <p>College Student | English Tutor</p>
+      </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Me Section Start -->
+    <section id="about">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col">
+            <h2>About Me</h2>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col-md-6">
+            <p>
+              Halo! Nama saya Ghibran Athaya Syura Pratama, seorang mahasiswa jurusan Pendidikan Sistem dan Teknologi Informasi di Universitas Pendidikan Indonesia. Saya juga merupakan Seorang Tutor Bahasa Inggris di English Time Indonesia. Saya memiliki ketertarikan pada pengembangan web dan sedang menekuni pembuatan website
+            . Selain coding, saya juga senang untuk berbagi ilmu yang saya pahami. Selamat datang di portofolio saya!
+            </p>
+          </div>
+          <div class="col-md-6">
+            <p>
+              Hello! My name is Ghibran Athaya Syura Pratama, a college student majoring in Information Systems and Technology Education at Universitas Pendidikan Indonesia. I am also an English tutor at English Time Indonesia. I have an interest in web development and currently focusing on creating websites. 
+              In addition to coding, I enjoy sharing the knowledge I’ve gained. Welcome to my portfolio! </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Me Section End -->
+
+    <!-- Projects Section Start -->
+    <section id="projects>
+      <div class="container">
+        <h2 class="fw-bold text-center mt-4 mb-5">Projects</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card">
+              <img src="BS/img/p1.png" class="card-img-top" alt="Project 1" />
+              <div class="card-body">
+                <h5 class="card-title">Konverter Dolar ke Rupiah (Bahasa C – Tugas Promdas)</h5>
+                <p class="card-text">
+                  Proyek ini merupakan aplikasi sederhana berbasis bahasa C yang berfungsi untuk mengonversi nilai mata uang dari dolar Amerika Serikat ke rupiah Indonesia. Dibuat sebagai bagian dari tugas mata kuliah Pemrograman Dasar
+                  (Promdas), program ini mengimplementasikan logika input-output, penggunaan variabel, dan operasi aritmatika dasar. Tujuannya adalah melatih pemahaman mahasiswa terhadap struktur program C serta penerapan konsep algoritma
+                  dalam konteks ekonomi sehari-hari.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card">
+              <img src="BS/img/p2.png" class="card-img-top" alt="Project 2" />
+              <div class="card-body">
+                <h5 class="card-title">Web Naquinity Ice Cream (HTML & CSS – Praktikum Promnet)</h5>
+                <p class="card-text">
+                  Naquinity Ice Cream adalah proyek web statis yang dikembangkan menggunakan HTML dan CSS dalam rangka praktikum pemrograman web dasar. Website ini menampilkan identitas brand es krim lokal dengan desain yang ceria dan
+                  user-friendly. Fokus utama proyek ini adalah pada struktur HTML dan styling visual menggunakan CSS, termasuk layout, dan warna. Proyek ini juga menjadi latihan awal dalam membangun tampilan web yang
+                  menarik dan konsisten.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card">
+              <img src="BS/img/p3.png" class="card-img-top" alt="Project 3" />
+              <div class="card-body">
+                <h5 class="card-title">Katalog Web Sambel Gedor (PHP, CSS, JS – Tugas UTS Promnet)</h5>
+                <p class="card-text">
+                  Proyek katalog web Sambel Gedor dikembangkan sebagai tugas UTS mata kuliah Pemrograman Internet (Promnet). Menggunakan kombinasi PHP untuk logika server-side, CSS untuk tampilan, dan JavaScript untuk interaktivitas,
+                  website ini menyajikan daftar produk sambal khas dengan fitur dinamis seperti filter kategori, tombol beli, dan efek hover. Tujuan utamanya adalah mengintegrasikan teknologi web modern dalam membangun sistem katalog yang
+                  responsif, fungsional, dan menarik secara visual.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Projects Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="text-center section-title mb-4">Contact</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <form id="contactForm">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="name" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Pesan</label>
+                <textarea class="form-control" id="message" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Kirim</button>
+            </form>
+          </div>
+          <div class="col-md-6">
+            <div class="ratio ratio-16x9">
+              <iframe src="https://www.youtube.com/embed/EHfx9LXzxpw" title="YouTube video" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"> </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer Section Start -->
+    <footer class="footer text-center bg-primary text-white">
+      <div>
+        <a href="https://www.instagram.com/ghibranath_/" class="text-white" target="_blank" rel="noopener">
+          <i class="fab fa-instagram fa-lg"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ghibran-athaya-syura-pratama-067b1230a/" class="text-white" target="_blank" rel="noopener">
+          <i class="fab fa-linkedin fa-lg"></i>
+        </a>
+        <a href="https://github.com/ghibran83" class="text-white" target="_blank" rel="noopener">
+          <i class="fab fa-github fa-lg"></i>
+        </a>
+      </div>
+      <div class="mt-3">&copy; Ghibran Athaya Syura Pratama | 2025</div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <script src="BS/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
